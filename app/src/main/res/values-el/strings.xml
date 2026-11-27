@@ -14,4 +14,9 @@
     <string name="main_donation_text">Το Fossify χρηματοδοτείται από χρήστες σαν εσάς!\n\nΟι δωρεές σας ενισχύουν τις βελτιώσεις και τις νέες λειτουργίες. Εκτιμούμε την υποστήριξή σας — παρακαλούμε σκεφτείτε να συνεισφέρετε!\n\nΣας ευχαριστούμε!</string>
     <string name="potentially_unsafe_apps">Πιθανώς επικίνδυνες εφαρμογές</string>
     <string name="signed_by">Υπογράφηκε από: %1$s</string>
+    <string name="package_id">Πακέτο: %1$s</string>
+    <string name="show_checkmarks_on_switches">Εμφάνιση σημαδιών ελέγχου στους διακόπτες</string>
+    <string name="storage_units">Μονάδες μέτρησης αποθηκευτικού χώρου</string>
+    <string name="storage_units_decimal">Δεκαδικό (1 kB = 1 000 bytes)</string>
+    <string name="storage_units_binary">Δυαδικό (1 KiB = 1 024 bytes)</string>
 </resources>
