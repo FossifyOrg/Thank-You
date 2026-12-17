@@ -16,4 +16,7 @@
     <string name="installed_by">Instalado por: %1$s</string>
     <string name="signed_by">Asinado por: %1$s</string>
     <string name="show_checkmarks_on_switches">Amosar marcas de verificación nos interruptores</string>
+    <string name="storage_units">Unidades de almacenamento</string>
+    <string name="storage_units_decimal">Decimal (1 kB = 1000 bytes)</string>
+    <string name="storage_units_binary">Binario (1 KiB = 1024 bytes)</string>
 </resources>
