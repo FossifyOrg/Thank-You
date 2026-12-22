@@ -12,5 +12,5 @@
     <string name="show_checkmarks_on_switches">Erakutsi kontrol-markak etengailuetan</string>
     <string name="storage_units">Biltegiratze-unitateak</string>
     <string name="storage_units_decimal">Hamartarra (1 kB = 1.000 byte)</string>
-    <string name="storage_units_binary">Bitarra (1 KiB = 1,024 bytes)</string>
+    <string name="storage_units_binary">Bitarra (1 KiB = 1.024 bytes)</string>
 </resources>
